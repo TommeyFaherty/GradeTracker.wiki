@@ -1,0 +1,1 @@
+When cloning the repository from the Github, an "install npm" will need to be run in the grade-tracker to create the node modules.
